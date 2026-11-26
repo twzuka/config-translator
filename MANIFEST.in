@@ -1,0 +1,5 @@
+include README.md .gitignore .gitattributes
+include requirements.txt requirements-dev.txt
+include run.bat run.sh
+recursive-include examples *.conf *.toml
+recursive-include tests *.py

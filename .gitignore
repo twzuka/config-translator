@@ -20,3 +20,12 @@ dist/
 *.pdf
 .DS_Store
 Thumbs.db
+*.whl
+*.rar
+*.bz2
+*.xz
+*.pyd
+*.dylib
+*.o
+*.obj
+*.class
