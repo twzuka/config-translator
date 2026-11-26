@@ -8,7 +8,7 @@ from io import StringIO
 
 import pytest
 
-from config_translator.cli import main
+from src.main import main
 
 SUCCESS = 0
 TRANSLATION_FAILURE = 1
@@ -19,7 +19,7 @@ def run_cli(*arguments):
     """Запустить пакет отдельным процессом с предсказуемой кодировкой."""
     environment = {**os.environ, "PYTHONIOENCODING": "utf-8"}
     return subprocess.run(
-        [sys.executable, "-m", "config_translator", *map(str, arguments)],
+        [sys.executable, "-m", "src.main", *map(str, arguments)],
         capture_output=True,
         text=True,
         encoding="utf-8",

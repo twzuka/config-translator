@@ -4,8 +4,13 @@ import tomllib
 
 import pytest
 
-from config_translator import TranslationError, translate, translate_file
-from config_translator.translator import TOML_INTEGER_MAX, TOML_INTEGER_MIN
+from src.main import (
+    TOML_INTEGER_MAX,
+    TOML_INTEGER_MIN,
+    TranslationError,
+    translate,
+    translate_file,
+)
 
 
 @pytest.mark.parametrize(

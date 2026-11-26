@@ -5,7 +5,7 @@ from typing import TypeAlias
 
 from lark import Tree
 
-from config_translator.errors import error_at
+from src.parser import error_at
 
 Value: TypeAlias = int | list["Value"] | dict[str, "Value"]
 BINARY_OPERATIONS = {"add": add, "subtract": sub, "multiply": mul}

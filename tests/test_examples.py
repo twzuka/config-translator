@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from config_translator import translate_file
+from src.main import translate_file
 
 EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
 

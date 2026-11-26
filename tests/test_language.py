@@ -4,9 +4,9 @@ import tomllib
 
 import pytest
 
-from config_translator import TranslationError, translate
-from config_translator.evaluator import evaluate
-from config_translator.parser import parse
+from src.evaluator import evaluate
+from src.main import TranslationError, translate
+from src.parser import parse
 
 
 @pytest.mark.parametrize(
