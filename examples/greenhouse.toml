@@ -1,0 +1,15 @@
+schedule = [[6, 12, 18], [7, 13, 19]]
+
+[irrigation]
+interval_minutes = 120
+duration_minutes = 5
+next_slot = 17
+zones = [1, 2, 3, 4]
+
+[[sensors]]
+zone = 1
+moisture_min = 35
+
+[[sensors]]
+zone = 2
+moisture_min = 40
